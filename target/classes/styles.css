@@ -1,0 +1,91 @@
+/* タスク管理システム - スタイルシート */
+
+/* ルート設定 */
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+}
+
+/* ボタンスタイル */
+.button {
+    -fx-background-radius: 5;
+    -fx-padding: 8 15 8 15;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-opacity: 0.9;
+}
+
+.button:pressed {
+    -fx-opacity: 0.8;
+}
+
+/* テーブルビュー */
+.table-view {
+    -fx-background-color: white;
+}
+
+.table-view .column-header {
+    -fx-background-color: #e3f2fd;
+    -fx-font-weight: bold;
+    -fx-padding: 10;
+}
+
+.table-view .table-cell {
+    -fx-padding: 8;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #bbdefb;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #e3f2fd;
+}
+
+/* コンボボックス */
+.combo-box {
+    -fx-background-radius: 5;
+}
+
+/* テキストフィールド */
+.text-field, .text-area {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #ccc;
+    -fx-padding: 5;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #2196F3;
+    -fx-border-width: 2;
+}
+
+/* DatePicker */
+.date-picker {
+    -fx-background-radius: 5;
+}
+
+/* ラベル */
+.label {
+    -fx-text-fill: #333;
+}
+
+/* セパレーター */
+.separator {
+    -fx-padding: 5 0 5 0;
+}
+
+/* ダイアログ */
+.dialog-pane {
+    -fx-background-color: white;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #2196F3;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: white;
+}

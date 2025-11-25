@@ -1,0 +1,14 @@
+com\taskmanager\dao\TaskDAO.class
+META-INF\MANIFEST.MF
+com\taskmanager\view\TaskView$2.class
+com\taskmanager\view\TaskView.class
+com\taskmanager\database\DBManager.class
+com\taskmanager\view\TaskView$3.class
+META-INF\maven\com.taskmanager\TaskManagementApp\pom.xml
+com\taskmanager\controller\TaskController$TaskStatistics.class
+com\taskmanager\view\TaskView$1.class
+com\taskmanager\controller\TaskController.class
+module-info.class
+com\taskmanager\Main.class
+META-INF\maven\com.taskmanager\TaskManagementApp\pom.properties
+com\taskmanager\model\Task.class
